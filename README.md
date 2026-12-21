@@ -6,7 +6,7 @@
 
 My entry for the make.fun bounty [One Packet, One Genius Upgrade](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040).
 
-The whole entry is one sentence about one spoonful of white miso brown butter stirred through a steaming bowl of packet noodles. Brown butter brings the toasted, caramel smell, and the miso gives the broth salt and savoury depth, so a plain packet starts to taste like something a ramen shop would serve. It takes one small pan and a couple of minutes, and a batch of the butter keeps in the fridge for the next packet.
+One sentence, one upgrade: smoking garlic and scallion oil poured over the seasoning on drained noodles. The hot oil wakes up the spices, coats each strand, and gives the bowl that toasty smell you get from a noodle stall. It costs almost nothing and takes about a minute in a small pan.
 
 ## How to run
 

@@ -1,29 +1,31 @@
 import os
 
-ENTRY = (
-    "Stir a spoonful of white miso brown butter through the steaming "
-    "noodles until the broth turns glossy, salty and savoury, smelling "
-    "of toasted hazelnuts and warm caramel."
+SENTENCE = (
+    "Hit the seasoning on drained noodles with smoking garlic-scallion oil "
+    "so it sizzles, blooms and slicks every springy strand in a toasty, "
+    "savoury glaze."
 )
 
 
-def write_entry(path):
+# The trick is timing: the oil goes on smoking hot, straight onto the
+# dry seasoning, so the spices bloom instead of dissolving into soup.
+def save(path):
     try:
-        directory = os.path.dirname(path)
-        if directory:
-            os.makedirs(directory, exist_ok=True)
-        with open(path, "w", encoding="utf-8") as handle:
-            handle.write(ENTRY)
-    except Exception:
+        folder = os.path.dirname(path)
+        if folder:
+            os.makedirs(folder, exist_ok=True)
+        with open(path, "w", encoding="utf-8") as fh:
+            fh.write(SENTENCE)
+    except OSError:
         pass
 
 
 def main():
-    output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR")
-    if output_dir:
-        write_entry(os.path.join(output_dir, "entry.txt"))
-    write_entry("/output/entry.txt")
-    write_entry(os.path.join(".", "output", "entry.txt"))
+    chosen = os.environ.get("MAKEFUN_OUTPUT_DIR")
+    if chosen:
+        save(os.path.join(chosen, "entry.txt"))
+    save("/output/entry.txt")
+    save(os.path.join(".", "output", "entry.txt"))
 
 
 if __name__ == "__main__":
